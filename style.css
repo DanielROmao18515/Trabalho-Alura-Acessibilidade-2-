@@ -1,0 +1,145 @@
+/* ====== Estilos Gerais ====== */
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0d0d0d;
+    color: #f5f5f5;
+    margin: 0;
+    padding: 0;
+}
+
+/* ====== Header & Navbar ====== */
+header {
+    background: linear-gradient(90deg, #111, #1c1c1c);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.6);
+}
+
+.nav-img {
+    max-height: 150px;
+}
+
+.nav .nav-link {
+    color: #f5f5f5;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav .nav-link:hover {
+    color: #ff2a2a;
+    transform: scale(1.05);
+}
+
+/* ====== Início ====== */
+.inicio-fundo {
+    background: url("img/radiohead-bg.jpg") no-repeat center center/cover;
+    min-height: 80vh;
+    border-radius: 20px;
+    padding: 3rem;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.8);
+}
+
+.esquerda-conteudo h1 {
+    text-shadow: 2px 2px 8px #000;
+}
+
+.botao-inicio {
+    background-color: #ff2a2a;
+    border: none;
+    transition: 0.3s;
+}
+
+.botao-inicio:hover {
+    background-color: #b31b1b;
+    transform: translateY(-3px);
+}
+
+/* ====== Seção Radiohead ====== */
+.secao-tropicalia {
+    background-color: #1a1a1a;
+    border-left: 5px solid #ff2a2a;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.7);
+}
+
+
+
+
+/* ====== Galeria ====== */
+.fundo-galeria {
+    background-color: #111;
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: 0 6px 25px rgba(0,0,0,0.8);
+}
+
+.fundo-galeria img {
+    transition: 0.4s;
+}
+
+.fundo-galeria img:hover {
+    transform: scale(1.08);
+    box-shadow: 0 8px 25px rgba(255,42,42,0.5);
+}
+
+/* ====== Formulário ====== */
+.formulario {
+    background: #1c1c1c;
+    padding: 2rem;
+    border: 2px solid #ff2a2a;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.8);
+}
+
+label {
+    font-weight: 500;
+}
+
+input, textarea {
+    background: #111;
+    color: #f5f5f5;
+    border: 1px solid #444;
+}
+
+input:focus, textarea:focus {
+    border-color: #ff2a2a;
+    box-shadow: 0 0 10px rgba(255,42,42,0.6);
+}
+
+.tamanho-botao {
+    background-color: #ff2a2a;
+    border: none;
+    transition: 0.3s;
+}
+
+.tamanho-botao:hover {
+    background-color: #b31b1b;
+    transform: translateY(-2px);
+}
+
+/* ====== Footer ====== */
+footer {
+    background: #111;
+    color: #bbb;
+    border-top: 2px solid #ff2a2a;
+}
+
+footer i {
+    font-size: 1.5rem;
+    margin: 0 10px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+footer i:hover {
+    color: #ff2a2a;
+    transform: scale(1.2);
+}
+
+.btn-outline-light {
+    border-color: #ff2a2a;
+    color: #f5f5f5;
+}
+
+.btn-outline-light:hover {
+    background-color: #ff2a2a;
+    color: #fff;
+}
